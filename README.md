@@ -1,0 +1,146 @@
+# Glass — Anti-AI-Slop Agent Skill for Frontend & UI Engineering
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
+[![Standard: agentskills.io](https://img.shields.io/badge/Standard-agentskills.io-111111.svg)](SKILL.md)
+[![Runtime: Node 18+](https://img.shields.io/badge/Node-18%2B-339933.svg)](package.json)
+[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-0-blue.svg)](package.json)
+
+**Stop shipping generic AI-generated websites.**
+
+`Glass` is a universal, token-efficient **Anti-AI-Slop AI agent skill** (`agentskills.io` standard) for **Claude Code, Cursor, Antigravity, Codex, Gemini CLI**, and browser chats (**ChatGPT, Claude, Gemini Web**). It audits and eliminates statistical AI UI fingerprints from existing codebases and guides layout-first, product-authentic frontend builds in **HTML/CSS, Tailwind CSS, React, Next.js, and Vite**—without turning every site into a cloned dark-mode agency template.
+
+---
+
+## Visual Proof (Built With Glass)
+
+A 5-section architectural lighting studio built cleanly under `Glass` rules—**0** static slop findings, **0** APCA contrast failures, **0px** desktop/mobile overflow, and **zero** obsidian+gold, bento-box, or `Inter + Mono` clichés:
+
+![Glass Showcase — Full-bleed architectural hero with clean refractive glass nav pill and terracotta spot CTA](docs/images/showcase-hero.png)
+
+| Staggered Arch & Soft-Edge CSS Masks | Botanical Pine Polarity Inversion & Monumental Footer |
+| :---: | :---: |
+| ![Staggered editorial layout with architectural arch mask and dissolving edge mask](docs/images/showcase-stagger.png) | ![Full-bleed botanical pine ledger band and monumental footer wordmark](docs/images/showcase-polarity.png) |
+
+---
+
+## What Makes Glass Different From Generic Design Prompts
+
+Most "make it look modern" prompts replace cheap AI slop with **fancy slop**—obsidian+gold palettes, indigo-purple gradients, stacked glass cards, all-caps eyebrow lines above every `<h1>`, two-tone half-colored headlines, and recycled `Inter + IBM Plex Mono` stacks.
+
+`Glass` solves both generic slop and fancy slop with four engineered guardrails:
+
+1. **Product-First Context Lock (Zero Template Copying):** Never copies reference layouts, fixed card counts, or rigid font/radius lookup tables. Every run locks the product, visitor goal, emotional register, usage cadence, and real media availability before editing a line of code.
+2. **Dual-Mode Workflow:**
+   - **Mode A — Surgical Polish (Refactor AI-Slop Apps):** Runs deterministic static + optional live DOM/APCA forensics → emits a 5–8 line **Deletion Manifest** → strips loud slop and "clean AI slop" (**actively replacing default AI fonts, cliché palettes, and boilerplate hero/card shells** unless custom brand fonts exist) while keeping every route, prop, state hook, handler, and test intact.
+   - **Mode B — Clean-Start (Build From Scratch):** Optional skippable asset/font intake → locks an anti-cliché 2-color OKLCH palette, modern foundry typography, and non-AI layout topology **before** styling → alternates section rhythms cleanly down the scroll.
+3. **Anti-Fancy-Slop & Accessibility Physics:** Preserves genuine brand polarity on real utilities (local clinics, B2B dashboards, and docs never turn into dark agency clones), enforces **W3G APCA perceptual contrast** (`|Lc| ≥ 75/60/45`) and **Frequency-Zero motion** (`0ms` on high-frequency daily shortcuts), permits clean refractive glassmorphism/CSS masks strictly where earned, and hard-gates WebGL shaders & Web Audio SFX **OFF by default**.
+4. **Zero-Dependency Forensic Scripts:** Pure Node 18+ static slop scanner (`audit-static.mjs`) + optional rendered Playwright DOM/APCA/overflow verifier (`audit-dom.mjs`) that auto-uses existing Chromium/Chrome/Edge and skips cleanly in `<1s` if Playwright is absent.
+
+---
+
+## Quick Install (30 Seconds)
+
+Requires **Node.js 18+** (zero `npm install` needed):
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/Mohit-webber/glass-ui.git
+cd glass-ui
+
+# 2. Install into your current project (.agents/skills/glass — Antigravity, Codex, Gemini CLI)
+node scripts/install.mjs --target agents
+
+# Or install globally for your AI coding agent:
+node scripts/install.mjs --target antigravity --global   # ~/.gemini/config/skills/glass
+node scripts/install.mjs --target claude --global        # ~/.claude/skills/glass
+node scripts/install.mjs --target cursor --global        # ~/.cursor/skills/glass
+node scripts/install.mjs --target all --global           # All supported agents at once
+```
+
+### Browser Chats (ChatGPT, Claude, Gemini Web)
+Copy or attach **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** (**939 tokens**) directly into your Custom GPT, Claude Project, Gemini Gem, or system prompt.
+
+---
+
+## Token Efficiency (Enforced by Automated Build Gate)
+
+Progressive disclosure keeps idle startup cost to **66 tokens** and caps typical full runs under **3,500 tokens** (measured using a conservative upper-bound estimator: `max(ceil(chars/4), ceil(words*1.35))`):
+
+| Loading Tier / Module | Tokens | When Loaded |
+| :--- | :---: | :--- |
+| **Tier 1 — Discovery** (`SKILL.md` YAML frontmatter) | **66** | Always (session startup) |
+| **Tier 2 — Core Router** (`SKILL.md` body) | **1,172** | Only when a UI task triggers Glass |
+| **Tier 3 — `references/copy-restraint.md`** | **517** | On-demand (botsplaining & empty-state rewrites) |
+| **Tier 3 — `references/forensics.md`** | **577** | On-demand (loud + clean AI-slop checklist) |
+| **Tier 3 — `references/stack-react.md`** | **589** | On-demand (React / Next.js / Vite refactor safety) |
+| **Tier 3 — `references/stack-tailwind.md`** | **613** | On-demand (Tailwind token & utility hygiene) |
+| **Tier 3 — `references/motion-physics.md`** | **683** | On-demand (custom easing & Frequency-Zero motion) |
+| **Tier 3 — `references/layout-first.md`** | **689** | On-demand (Clean-Start layout planning) |
+| **Tier 3 — `references/art-direction.md`** | **823** | On-demand (6 modern topologies, type & 1% craft) |
+| **Tier 3 — `references/ux-ergonomics.md`** | **844** | On-demand (forms, controls, nav & cognitive load) |
+| **Tier 3 — `references/craft-physics.md`** | **845** | On-demand (APCA/OKLCH optics, micro-type & surfaces) |
+| **Tier 3 — `references/brand-systems.md`** | **873** | On-demand (anti-cliché palettes, type voices, harmony, clean glass/masks) |
+| **Browser-Chat Tier** (`dist/PROMPT_LITE.md`) | **939** | Standalone web-chat edition |
+| **Typical Run Total** *(Core + 2 largest refs + static JSON)* | **≤ 3,490** | Strictly under **3,500-token** ceiling |
+
+---
+
+## Standalone CLI Forensic Audits
+
+Run the deterministic UI audits directly from any terminal or CI pipeline:
+
+```bash
+# Tier 0: Zero-dependency static code scanner (14 AI-slop detectors + stack detection)
+node scripts/audit-static.mjs ./src
+
+# Tier 1: Optional rendered DOM + W3G APCA contrast + 1440px/390px overflow check
+# Auto-falls back Chromium -> Chrome -> Edge; skips cleanly in <1s if Playwright is absent.
+node scripts/audit-dom.mjs http://localhost:3000
+
+# Tier 2: Optional capped visual critique capture (at most 2 viewport PNGs saved to disk)
+node scripts/audit-dom.mjs http://localhost:3000 --shots ./.qa-shots
+```
+
+---
+
+## Benchmarks (Including "Boring Site" Anti-Uniformity Tests)
+
+Stress-tested across five contrasting builds—including three unglamorous utility/service sites—to verify zero house-style leakage and zero logic regressions:
+
+| Benchmark | Mode | Static Slop Findings | APCA Fails | Mobile Overflow (`390px`) | Logic Regression |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| Local Family Dental Clinic | Surgical Polish | `27 → 0` | `0` | `219px → 0px` | Pass |
+| Dense B2B Invoicing Dashboard | Surgical Polish | `24 → 0` | `0` | `483px → 0px` | Pass |
+| Plain Webhook API Docs | Clean-Start | `0` | `0` | `0px` | N/A |
+| Rugged Field Watch Launch *(0 photos)* | Clean-Start | `0` | `0` | `0px` | Pass |
+| SOLIS Architectural Studio *(5 sections)* | Clean-Start | `0` | `0` | `0px` | Pass |
+
+---
+
+## Development & Release Checks
+
+```bash
+# Recompile dist/PROMPT_LITE.md and enforce frontmatter, link, and token ceilings
+npm run build
+
+# Run full automated verification suite (static audit, graceful DOM skip, cross-AI install)
+npm run verify
+```
+
+---
+
+## Want Your AI-Built Site or App Professionally Retouched?
+
+`Glass` Core is free and MIT-licensed forever. If you shipped an AI-generated SaaS landing page or web app and want a hands-on **48-hour Anti-Slop UI Retouch** (custom typography, brand color system, layout rebuild, and mobile/APCA polish), reach out directly:
+
+- **Email:** [webfieldstudio@gmail.com](mailto:webfieldstudio@gmail.com)
+
+If `Glass` saved your build from looking like AI slop, **drop a star on this repo** so more builders find it.
+
+---
+
+### Accessibility & Legal Scope
+`audit-dom.mjs` reports heuristic W3G APCA contrast diagnostics to catch legibility regressions early during engineering—it is a developer QA aid, not legal WCAG/ADA compliance certification.
+
+## License
+MIT — free to use, fork, and ship in personal or commercial projects.

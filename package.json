@@ -1,0 +1,50 @@
+{
+  "name": "glass-ui",
+  "version": "1.5.0",
+  "description": "Glass — universal, token-efficient Anti-AI-Slop agent skill for Claude Code, Cursor, Antigravity, Codex & Gemini CLI. Strips AI UI clichés and builds product-authentic websites and apps.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mohit <webfieldstudio@gmail.com>",
+  "homepage": "https://github.com/Mohit-webber/glass-ui#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mohit-webber/glass-ui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mohit-webber/glass-ui/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "references/",
+    "scripts/",
+    "dist/"
+  ],
+  "scripts": {
+    "build": "node scripts/build-lite.mjs",
+    "verify": "node scripts/verify-release.mjs",
+    "audit:static": "node scripts/audit-static.mjs",
+    "audit:dom": "node scripts/audit-dom.mjs",
+    "install:skill": "node scripts/install.mjs"
+  },
+  "keywords": [
+    "anti-ai-slop",
+    "agent-skills",
+    "agentskills",
+    "ai-ui-design",
+    "frontend-design",
+    "claude-code-skill",
+    "cursor-rules",
+    "antigravity-skill",
+    "codex-skill",
+    "ui-forensics",
+    "apca-contrast",
+    "design-engineering",
+    "tailwindcss",
+    "web-design"
+  ]
+}
