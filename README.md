@@ -38,8 +38,15 @@ Most "make it look modern" prompts replace cheap AI slop with **fancy slop**—o
 
 ---
 
-## Quick Install (30 Seconds)
+## Quick Install — Pick Your Platform
 
+| Where you work | What to use | How to get it |
+| :--- | :--- | :--- |
+| **Claude Code, Antigravity, Cursor, Codex, Gemini CLI** | Full `Glass` skill (`/glass`) | Clone repo + run `node scripts/install.mjs` below |
+| **Claude.ai (Web / Desktop)** | Uploadable `/glass` Skill **or** Project | Download **`glass-skill.zip`** from [Releases](https://github.com/Mohit-webber/glass-ui/releases/latest) → **Settings → Capabilities → Skills → Upload** *(or paste [`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md) in a Claude Project)* |
+| **ChatGPT / Gemini Web** | Lite prompt (`924 tokens`) | Copy or attach **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** into your Custom GPT, Gemini Gem, or chat |
+
+### Option 1: Coding Agents (Claude Code, Antigravity, Cursor, Codex, Gemini CLI)
 Requires **Node.js 18+** (zero `npm install` needed):
 
 ```bash
@@ -57,8 +64,9 @@ node scripts/install.mjs --target cursor --global        # ~/.cursor/skills/glas
 node scripts/install.mjs --target all --global           # All supported agents at once
 ```
 
-### Browser Chats (ChatGPT, Claude, Gemini Web)
-Copy or attach **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** (**924 tokens**) directly into your Custom GPT, Claude Project, Gemini Gem, or system prompt.
+### Option 2: Web Chats (Claude.ai, ChatGPT, Gemini Web)
+- **Claude.ai Skills (`/glass`):** Download **`glass-skill.zip`** from the [latest GitHub Release](https://github.com/Mohit-webber/glass-ui/releases/latest) and upload it under **Settings → Capabilities → Skills**.
+- **Claude Projects / Custom GPTs / Gemini Gems:** Copy or attach **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** (**924 tokens**) as your system instructions.
 
 ---
 
