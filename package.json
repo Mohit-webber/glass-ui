@@ -1,6 +1,6 @@
 {
   "name": "glass-ui",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Glass — universal, token-efficient Anti-AI-Slop agent skill for Claude Code, Cursor, Antigravity, Codex & Gemini CLI. Strips AI UI clichés and builds product-authentic websites and apps.",
   "type": "module",
   "license": "MIT",

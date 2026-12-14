@@ -20,4 +20,5 @@ Replace abstract benefits with concrete user outcomes, numbers, or domain terms:
 - **Labels & buttons:** Use direct action verbs (*"Save changes"*, *"Export CSV"*, *"Book visit"*), not vague marketing slogans (*"Get started on your journey"*).
 - **Eyebrows & badges:** At most **1** eyebrow/status pill per page—never stack tiny all-caps micro-tags or sparkle emojis (`✨`, `🚀`, `⚡`) above every section heading.
 - **Error & helper text:** State what went wrong and how to fix it in plain language, placed immediately next to the affected control.
+- **No Prompt Parroting:** Never turn the user's descriptive brief adjectives (`luxury`, `nobility`, `aesthetic`, `snaps`, `modern`) into literal navbar links or slogans (e.g. `"SNAP SPOTS"`, `"POURED TO BE PHOTOGRAPHED"`, `"Luxury Aesthetic Coffee"`). Luxury and photogenic appeal come from restraint and real domain nouns (`House`, `Menu`, `Spaces`, `Salon`, `Reserve`), never announcing themselves.
 - **Voice fit:** Match the user's real domain. A local hardware supplier, medical clinic, or B2B ledger should sound plain-spoken, honest, and respectful of the reader's time—never like a VC launch thread.

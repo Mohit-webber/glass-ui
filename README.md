@@ -58,7 +58,7 @@ node scripts/install.mjs --target all --global           # All supported agents 
 ```
 
 ### Browser Chats (ChatGPT, Claude, Gemini Web)
-Copy or attach **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** (**939 tokens**) directly into your Custom GPT, Claude Project, Gemini Gem, or system prompt.
+Copy or attach **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** (**924 tokens**) directly into your Custom GPT, Claude Project, Gemini Gem, or system prompt.
 
 ---
 
@@ -69,19 +69,19 @@ Progressive disclosure keeps idle startup cost to **66 tokens** and caps typical
 | Loading Tier / Module | Tokens | When Loaded |
 | :--- | :---: | :--- |
 | **Tier 1 — Discovery** (`SKILL.md` YAML frontmatter) | **66** | Always (session startup) |
-| **Tier 2 — Core Router** (`SKILL.md` body) | **1,172** | Only when a UI task triggers Glass |
-| **Tier 3 — `references/copy-restraint.md`** | **517** | On-demand (botsplaining & empty-state rewrites) |
+| **Tier 2 — Core Router** (`SKILL.md` body) | **1,167** | Only when a UI task triggers Glass |
 | **Tier 3 — `references/forensics.md`** | **577** | On-demand (loud + clean AI-slop checklist) |
 | **Tier 3 — `references/stack-react.md`** | **589** | On-demand (React / Next.js / Vite refactor safety) |
 | **Tier 3 — `references/stack-tailwind.md`** | **613** | On-demand (Tailwind token & utility hygiene) |
+| **Tier 3 — `references/copy-restraint.md`** | **618** | On-demand (anti-botsplaining & anti-prompt-parroting) |
 | **Tier 3 — `references/motion-physics.md`** | **683** | On-demand (custom easing & Frequency-Zero motion) |
-| **Tier 3 — `references/layout-first.md`** | **689** | On-demand (Clean-Start layout planning) |
-| **Tier 3 — `references/art-direction.md`** | **823** | On-demand (6 modern topologies, type & 1% craft) |
+| **Tier 3 — `references/layout-first.md`** | **689** | On-demand (utility/app layout-first planning) |
+| **Tier 3 — `references/art-direction.md`** | **788** | On-demand (6 modern topologies, anti-SVG-clip-art ban & 1% craft) |
+| **Tier 3 — `references/brand-systems.md`** | **818** | On-demand (anti-cliché palettes, audience-era fit, type voices, harmony, clean glass/masks) |
 | **Tier 3 — `references/ux-ergonomics.md`** | **844** | On-demand (forms, controls, nav & cognitive load) |
 | **Tier 3 — `references/craft-physics.md`** | **845** | On-demand (APCA/OKLCH optics, micro-type & surfaces) |
-| **Tier 3 — `references/brand-systems.md`** | **873** | On-demand (anti-cliché palettes, type voices, harmony, clean glass/masks) |
-| **Browser-Chat Tier** (`dist/PROMPT_LITE.md`) | **939** | Standalone web-chat edition |
-| **Typical Run Total** *(Core + 2 largest refs + static JSON)* | **≤ 3,490** | Strictly under **3,500-token** ceiling |
+| **Browser-Chat Tier** (`dist/PROMPT_LITE.md`) | **924** | Standalone web-chat edition |
+| **Typical Run Total** *(Core + 2 largest refs + static JSON)* | **≤ 3,456** | Strictly under **3,500-token** ceiling |
 
 ---
 
@@ -114,6 +114,7 @@ Stress-tested across five contrasting builds—including three unglamorous utili
 | Plain Webhook API Docs | Clean-Start | `0` | `0` | `0px` | N/A |
 | Rugged Field Watch Launch *(0 photos)* | Clean-Start | `0` | `0` | `0px` | Pass |
 | SOLIS Architectural Studio *(5 sections)* | Clean-Start | `0` | `0` | `0px` | Pass |
+| KŌRŌ Flagship Coffee House *(3 pages)* | Clean-Start | `0` | `0` | `0px` | Pass |
 
 ---
 
