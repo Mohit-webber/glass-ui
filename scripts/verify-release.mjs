@@ -11,10 +11,11 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const run = (rel, args = []) => JSON.parse(execFileSync(process.execPath, [path.join(ROOT, rel), ...args], { encoding: "utf8", timeout: 15000 }));
 
-// [1] Validate frontmatter, reference links, dist/PROMPT_LITE.md & token budgets
+// [1] Validate frontmatter, reference links, dist/PROMPT_LITE.md, dist/GLASS_FULL.md & token budgets
 const build = run("scripts/build-lite.mjs");
 assert.equal(build.ok, true);
 assert.ok(fs.existsSync(path.join(ROOT, "dist", "PROMPT_LITE.md")));
+assert.ok(fs.existsSync(path.join(ROOT, "dist", "GLASS_FULL.md")));
 
 // [2] Enforce zero external dependencies across core scripts
 for (const rel of ["scripts/audit-static.mjs", "scripts/fetch-media.mjs", "scripts/build-lite.mjs", "scripts/install.mjs", "scripts/verify-release.mjs"]) {
@@ -54,7 +55,7 @@ try {
 
   console.log(JSON.stringify({
     ok: true,
-    suite: "glass-v1.6.0-release",
+    suite: "glass-v1.7.0-release",
     results: { budgets: build.budgets, zeroExternalDeps: "PASS", staticAudit: { slopHits: slopRes.totalFindings, cleanHits: 0 }, domFallback: domRes.reason, mediaFetcher: "PASS", crossAiInstall: { targets: 3, files: inst.fileCount } }
   }, null, 2));
 } finally {

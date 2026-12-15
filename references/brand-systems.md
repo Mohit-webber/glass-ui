@@ -1,24 +1,28 @@
-# Brand Systems: 8 Visual Grammars, 5 Diversity Axes & Earned Effects
+# Brand Systems: 8 Concrete Topologies, Serif Quarantine & Harmony
 
-Never fall into one house style (e.g. travertine + floating glass pill + low-left H1). Pick 1 grammar from the product's soul and vary all 5 axes independently.
+Never repeat one house style (travertine + glass pill, serif + cream, or 2-col hero + 3 cards). Pick 1 topology from product soul and lock a verified font.
 
-## 1. The 8 Distinct Visual Grammars (Choose 1 by Product Soul)
-1. **Diagonal Chromatic Poster** *(film, media, events, studios)*: Razor `0px` angled color-blocks (crimson/vermilion/cobalt), colossal condensed type crossing seams, **vertical left spine nav**—zero glass blur.
-2. **Playful Tactile Pop** *(drinks, food, books, youth apps)*: Vivid sunlit grounds (butter yellow, tangerine, mint, cream), organic curved wave shapes, chunky ink-trap display, bold spot CTA, tilted floating products.
-3. **Ice-Silver Industrial Showroom** *(hardware, audio, drones, robotics)*: Frost-silver daylight (`#EDF1F5`), giant ghosted outline wordmark behind floating aluminum product, micro-spec top bar (clock + `menu` chip), quiet low-left caption.
-4. **Modular Cyber Matrix** *(security, AI infra, dev platforms)*: Exposed viewport-filling rounded-cell grid revealing subject behind seams, **bottom-docked nav**, phosphor/signal accent tiles, live console rail.
-5. **Swiss Macro Precision** *(watches, aerospace, pro gear)*: Centered macro product photo, wide-tracked uppercase centered display, bracketed `[01]` top index nav, rectangular anodized CTA bottom-center.
-6. **Stark Dual-Plane Lookbook** *(fashion, beauty, fragrance)*: 50/50 high-contrast split planes, delicate centered monogram, razor hairline CTA straddling the seam.
-7. **Atmospheric Architectural Canvas** *(strictly interiors, hospitality, architecture)*: Full-bleed stone/wood photo, floating refractive glass pill, low-left headline, numbered hairline ledger.
-8. **Daylight / Graphite Pro Instrument** *(B2B SaaS, finance, docs)*: Crisp paper (`#F6F4EF`) or calibrated graphite workspace, hairline tables, `tabular-nums`, zero poster theater.
+## 1. The 8 Structurally Distinct Topologies (`T1–T8`)
+1. **T1 — Masthead + Edge Strip** *(apparel/retail)*: Hairline nav → `100vw` uppercase sans wordmark → `1px` meta rule → 4-col frameless photo strip (`0` card boxes, `0` hero buttons).
+2. **T2 — Bottom-Pinned Mark** *(studios/agencies)*: Atmospheric canvas, quiet 3-line centered thesis, colossal `16–18vw` wordmark pinned flush bottom.
+3. **T3 — Object-Over-Type** *(hardware/watches/audio/fashion)*: Edge-to-edge display behind centered cutout/portrait + 4-corner micro-specs (`>= 60%` open space).
+4. **T4 — Asymmetric Pinboard** *(creative/editorial)*: Vast open ground, centered H1 + 1 CTA, 3–4 uneven staggered plates (`grid-area` offsets)—zero symmetry.
+5. **T5 — 50/50 Split + Spec Grid** *(food/drinks/DTC)*: Left `50%` full-bleed photo; right `50%` bold condensed display top + `1px` ruled spec cells + full-width bottom CTA.
+6. **T6 — Swiss Horizontal Bands** *(events/film/launches)*: Chromatic ground split by `1px` horizontal rules; low-left giant grotesk + low-right inset photo.
+7. **T7 — Atmospheric Full-Bleed** *(strictly interiors/architecture/hospitality)*: Full-bleed photo, subtle nav or clean glass pill, low-left H1, numbered hairline ledger below.
+8. **T8 — Daylight/Graphite Pro Instrument** *(SaaS/fintech/docs)*: Crisp paper (`#F6F4EF`) or calibrated graphite, hairline nav, immediate `tabular-nums` workspace—zero poster theater.
 
-## 2. Vary All 5 Axes + Era Calibration
-- **Nav:** Top hairline | Floating pill *(#7 only)* | Bottom dock *(#4)* | Vertical spine *(#1)* | Bracketed `[01]` *(#5)* | Centered monogram *(#6)*.
-- **Focal Anchor:** Center product *(#3/#5)* | Diagonal seam *(#1)* | 50/50 split *(#6)* | Left type + floating right objects *(#2)* | Low-left *(#7)* | Direct workspace *(#8)*.
-- **Geometry:** Razor `0px` | Crisp `6–12px` | Organic waves/pills.
-- **Era & Anti-Cliché:** 16–35 luxury = stone/chrome/monochrome + grotesque/display (never 1990s wine menus or bridal italics). Reject vertical clichés (finance != obsidian+gold; SaaS != purple/indigo) and replace AI fonts (`Inter`, `Space Grotesk`, `Roboto`, `Poppins`, `IBM Plex Mono`) on Clean-Start & polish.
-- **Type Voices:** Architectural (`Clash Display`, `Switzer`, `General Sans`, `Syne`, `Bricolage Grotesque`) · Poster (`Barlow Condensed`, `Archivo`, `Unbounded`) · Editorial (`Cormorant Garamond`, `Boska`, `Fraunces`) · Reading (`Satoshi`, `Instrument Sans`, `Source Serif 4`).
+## 2. Serif Quarantine & Verified Type Matrix
+Suggesting un-hosted font names causes silent fallback to `Cormorant`/`Playfair`. Use verified fonts:
+- **SERIF QUARANTINE:** Serifs (`Cormorant Garamond`, `Newsreader`, `Fraunces`, `Instrument Serif`) ONLY for heritage print, literature, wine, or classical hospitality. **BANNED** on SaaS, fintech, hardware, agencies, modern cafés (16–35), e-commerce, and startups unless requested.
+- **Google Fonts Verified (Default ~80% of Builds):**
+  - *Neo-Grotesk / Studio:* `Bricolage Grotesque`, `Plus Jakarta Sans`, `Syne`, `Outfit`
+  - *Condensed / Poster / DTC:* `Barlow Condensed`, `Archivo`, `Big Shoulders Display`, `Unbounded`, `Oswald`
+  - *Technical / SaaS:* `Hanken Grotesk`, `Manrope`, `DM Mono`, `JetBrains Mono`
+  - *Tactile Consumer Pop:* `Bricolage Grotesque`, `Fredoka`, `Rubik`
+- **Fontshare CDN (Only with explicit `api.fontshare.com/v2/css?f[]=...`):** `Clash Display`, `Satoshi`, `Switzer`, `General Sans`, `Cabinet Grotesk`.
+- **Replace AI Defaults on Polish:** Swap `Inter`, `Space Grotesk`, `Roboto`, `Poppins`, `DM Sans`, `IBM Plex Mono` unless custom brand fonts exist.
 
 ## 3. Harmony & Earned Effects
-- **Harmony Contract:** Lock (1) spacing rhythm, (2) 2-color OKLCH ramp + 1 spot accent, (3) 1 `geometry_voice`, and (4) 1 type voice across every section—never repeat adjacent layouts.
-- **Earned Effects:** Clean refractive glass (`blur(12px)` + `1px` rim, ZERO shadow stack) ONLY over photos in Grammar #7; `clip-path` diagonals/arches/waves matching `geometry_voice`. Zero decorative glass/masks on boring `tool`/`read`/`service` apps.
+- Lock (1) spacing rhythm, (2) 2-color OKLCH ramp + 1 spot accent, (3) 1 `geometry_voice` (`0px`, `6–10px`, or organic pills), and (4) 1 type voice across all sections—while strictly varying section topologies down the scroll.
+- Clean refractive glass (`blur(12px)` + `1px` rim, zero heavy shadow stack) ONLY over photos in `T7`; razor `1px` rules in `T1`/`T5`/`T6`/`T8`. Zero glass on boring tools.

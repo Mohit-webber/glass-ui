@@ -33,7 +33,8 @@ Most "make it look modern" prompts replace cheap AI slop with **fancy slop**—o
 
 `Glass` solves both generic slop and fancy slop with four engineered guardrails:
 
-1. **8 Distinct Visual Grammars & 5 Diversity Axes (Zero House Style):** Never copies reference layouts or repeats one "dark glass" look across unrelated brands. Independently calibrates **Visual Grammar** (*Diagonal Poster, Playful Tactile Pop, Ice-Silver Industrial, Cyber Matrix, Swiss Macro, 50/50 Lookbook, Atmospheric Architectural, or Daylight/Graphite Pro Instrument*), **Nav Architecture**, **Focal Anchor**, **Geometry**, and **Audience Era**.
+1. **8 Concrete Layout Topologies (`T1–T8`) & Serif Quarantine (Zero Template Lock-In):** Dissected from live Awwwards winners so every build locks a distinct CSS Grid skeleton (*Masthead+Strip, Bottom-Pinned Wordmark, Object-Over-Type, Asymmetric Pinboard, 50/50 Split+Spec Grid, Swiss Horizontal Bands, Atmospheric Full-Bleed, or Direct Pro Instrument*) and strictly alternates downstream section layouts (`Sec 1 != Sec 2 != Sec 3`). Quarantines serifs to heritage editorial/print—defaulting ~80% of builds to 100%-loadable Google Fonts Neo-Grotesks & Condensed Sans.
+2. **First-Shot Anti-Clutter Ceiling (Pass 1 = Final Quality):** Hard caps every hero to **max 3 visual groups** with **`>= 45%` whitespace** and runs a mandatory pre-code subtraction pass (`>= 3` borders/badges/nested boxes cut before output) so you don't have to prompt twice to declutter.
 2. **3-Tier Automatic Real-Photo Protocol (`scripts/fetch-media.mjs`):** On photo-driven brands, proactively adds real photography via your agent's native image-gen tool or the included zero-dependency `fetch-media.mjs` CLI (official free Pexels / Unsplash / Openverse APIs)—strictly banning cartoon SVG clip-art scenes and hallucinated 404 URLs.
 3. **Dual-Mode Workflow:**
    - **Mode A — Surgical Polish (Refactor AI-Slop Apps):** Runs deterministic static + optional live DOM/APCA forensics → emits a 5–8 line **Deletion Manifest** → strips loud slop and "clean AI slop" (**actively replacing default AI fonts, cliché palettes, and boilerplate hero/card shells** unless custom brand fonts exist) while keeping every route, prop, state hook, handler, and test intact.
@@ -48,7 +49,7 @@ Most "make it look modern" prompts replace cheap AI slop with **fancy slop**—o
 | :--- | :--- | :--- |
 | **Claude Code, Antigravity, Cursor, Codex, Gemini CLI** | Full `Glass` skill (`/glass`) | Clone repo + run `node scripts/install.mjs` below |
 | **Claude.ai (Web / Desktop)** | Uploadable `/glass` Skill **or** Project | Download **`glass-skill.zip`** from [Releases](https://github.com/Mohit-webber/glass-ui/releases/latest) → **Settings → Capabilities → Skills → Upload** *(or paste [`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md) in a Claude Project)* |
-| **ChatGPT / Gemini Web** | Lite prompt (`924 tokens`) | Copy or attach **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** into your Custom GPT, Gemini Gem, or chat |
+| **ChatGPT / Gemini Web / Gemini Gems** | Lite (`874 tok`) **or** Full 1-File `.md` | Upload **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** (fast chat) or **[`dist/GLASS_FULL.md`](dist/GLASS_FULL.md)** (full Gemini Gem / Custom GPT knowledge). **Never upload `scripts/*.mjs`** in web chats—those are local CLI tools. |
 
 ### Option 1: Coding Agents (Claude Code, Antigravity, Cursor, Codex, Gemini CLI)
 Requires **Node.js 18+** (zero `npm install` needed):
@@ -68,9 +69,9 @@ node scripts/install.mjs --target cursor --global        # ~/.cursor/skills/glas
 node scripts/install.mjs --target all --global           # All supported agents at once
 ```
 
-### Option 2: Web Chats (Claude.ai, ChatGPT, Gemini Web)
+### Option 2: Web Chats (Claude.ai, ChatGPT, Gemini Web / Gems)
 - **Claude.ai Skills (`/glass`):** Download **`glass-skill.zip`** from the [latest GitHub Release](https://github.com/Mohit-webber/glass-ui/releases/latest) and upload it under **Settings → Capabilities → Skills**.
-- **Claude Projects / Custom GPTs / Gemini Gems:** Copy or attach **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** (**937 tokens**) as your system instructions.
+- **Gemini Gems / Custom GPTs / Claude Projects:** Upload **[`dist/GLASS_FULL.md`](dist/GLASS_FULL.md)** (single `.md` file combining `SKILL.md` + all 10 references — zero `.mjs` upload errors) or paste **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** (**874 tokens**) into system instructions.
 
 ---
 
@@ -81,19 +82,20 @@ Progressive disclosure keeps idle startup cost to **66 tokens** and caps typical
 | Loading Tier / Module | Tokens | When Loaded |
 | :--- | :---: | :--- |
 | **Tier 1 — Discovery** (`SKILL.md` YAML frontmatter) | **66** | Always (session startup) |
-| **Tier 2 — Core Router** (`SKILL.md` body) | **1,189** | Only when a UI task triggers Glass |
+| **Tier 2 — Core Router** (`SKILL.md` body) | **1,144** | Only when a UI task triggers Glass |
 | **Tier 3 — `references/forensics.md`** | **577** | On-demand (loud + clean AI-slop checklist) |
 | **Tier 3 — `references/stack-react.md`** | **589** | On-demand (React / Next.js / Vite refactor safety) |
 | **Tier 3 — `references/stack-tailwind.md`** | **613** | On-demand (Tailwind token & utility hygiene) |
 | **Tier 3 — `references/copy-restraint.md`** | **618** | On-demand (anti-botsplaining & anti-prompt-parroting) |
 | **Tier 3 — `references/motion-physics.md`** | **683** | On-demand (custom easing & Frequency-Zero motion) |
 | **Tier 3 — `references/layout-first.md`** | **689** | On-demand (utility/app layout-first planning) |
-| **Tier 3 — `references/art-direction.md`** | **838** | On-demand (diverse topologies, photo art-direction & 1% craft) |
+| **Tier 3 — `references/art-direction.md`** | **734** | On-demand (CSS skeletons, anti-clutter law & 1% craft) |
+| **Tier 3 — `references/brand-systems.md`** | **802** | On-demand (`T1–T8` grammars, Serif Quarantine & effects) |
 | **Tier 3 — `references/ux-ergonomics.md`** | **844** | On-demand (forms, controls, nav & cognitive load) |
 | **Tier 3 — `references/craft-physics.md`** | **845** | On-demand (APCA/OKLCH optics, micro-type & surfaces) |
-| **Tier 3 — `references/brand-systems.md`** | **860** | On-demand (8 visual grammars, 5 diversity axes, era fit & effects) |
-| **Browser-Chat Tier** (`dist/PROMPT_LITE.md`) | **937** | Standalone web-chat edition |
-| **Typical Run Total** *(Core + 2 largest refs + static JSON)* | **≤ 3,494** | Strictly under **3,500-token** ceiling |
+| **Browser-Chat Lite** (`dist/PROMPT_LITE.md`) | **874** | Fast web-chat paste / attachment |
+| **Single-File Gem Bundle** (`dist/GLASS_FULL.md`) | **8,310** | Full `.md` bundle for Gemini Gems / Custom GPTs |
+| **Typical Run Total** *(Core + 2 largest refs + static JSON)* | **≤ 3,433** | Strictly under **3,500-token** ceiling |
 
 ---
 
