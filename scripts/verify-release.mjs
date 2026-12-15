@@ -55,7 +55,7 @@ try {
 
   console.log(JSON.stringify({
     ok: true,
-    suite: "glass-v1.7.0-release",
+    suite: "glass-v1.8.0-release",
     results: { budgets: build.budgets, zeroExternalDeps: "PASS", staticAudit: { slopHits: slopRes.totalFindings, cleanHits: 0 }, domFallback: domRes.reason, mediaFetcher: "PASS", crossAiInstall: { targets: 3, files: inst.fileCount } }
   }, null, 2));
 } finally {

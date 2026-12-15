@@ -1,36 +1,40 @@
-# Glass — Full Reference Bundle (Single-File Edition for Gemini Gems, Claude Projects & Custom GPTs)
+# Glass v1.8 — Full Reference Bundle (Single-File Edition for Gemini Gems, Claude Projects & Custom GPTs)
 
 > Upload ONLY this single `.md` file (or `PROMPT_LITE.md`) in browser AI apps. Do not upload `scripts/*.mjs`—those are local Node.js CLI tools for coding agents.
 
 # Glass — Product-First Craft & Anti-Slop Protocol
 
-Never repeat one layout, clutter Pass 1, or default to serifs. Lock a distinct blueprint, verified font voice, and pre-code cuts before coding.
+Never repeat one layout, clutter Pass 1, use generic gradients, or default to serifs. Works identically on every AI (zero MCPs) by printing a concrete spec BEFORE coding.
 
-## 1. Pre-Code Blueprint Lock (5 Lines)
+## 1. Mandatory Pre-Code Contract (Print 6 Lines First!)
+Print this 6-line spec before any HTML/CSS/JSX; obey every locked value:
 ```text
-Product & Era:    <goal + audience age/era + 2-3 feeling words>
-Layout Blueprint: <1 of T1-T8 + distinct Sec 2 & Sec 3 — Sec 1 != Sec 2 != Sec 3>
-Type Voice:       <Google Fonts verified Sans/Grotesk/Condensed — SERIF QUARANTINED>
-Color & Media:    <2-color OKLCH world + 1 spot accent + photo tier>
-Pre-Code Cut:     <3 clutter items deleted BEFORE coding so Pass 1 ships clean>
+GLASS SPEC:
+- Topology:  <1 of T1-T8 + distinct Sec 2 & Sec 3 — Sec 1 != Sec 2 != Sec 3>
+- Surface:   <90% neutral ladder + 1 surgical CTA accent — 0 decorative gradients>
+- Type:      <Google Fonts Sans/Grotesk/Condensed (lh 0.88-1.08, ls -0.03/-0.05em) — SERIF QUARANTINED>
+- Geometry:  <1 radius family (0-2px | 6-8px | 16-24px) + 0 0 0 1px ring-border>
+- Hero Cap:  <exact <=3 hero groups + >=45% empty whitespace>
+- Cut First: <3 clutter items deleted BEFORE coding so Pass 1 ships clean>
 ```
-- **8 Topologies (Ban 2-col hero + 3-card rows):** `T1 Masthead+Strip` *(100vw wordmark+strip)* | `T2 Bottom-Pinned` *(centered thesis+16vw bottom mark)* | `T3 Object-Over-Type` *(display behind cutout+4-corner specs)* | `T4 Pinboard` *(centered H1+staggered plates)* | `T5 50/50 Split+Spec` *(photo left+1px spec right)* | `T6 Swiss Bands` *(1px rows+low-left type+inset photo)* | `T7 Full-Bleed` *(interiors/hospitality ONLY)* | `T8 Pro Instrument` *(immediate workspace/ledger)*.
-- **First-Shot Anti-Clutter Cap:** Max **3 hero groups** (`Nav` + `Title/1-CTA` + `1 Anchor`) and **`>= 45%` whitespace**. Zero hero stat chips, zero hero logo walls, zero floating badges on photos, zero nested cards.
-- **Serif Quarantine:** Default to Google Fonts non-serif (`Bricolage Grotesque`, `Plus Jakarta Sans`, `Syne`, `Barlow Condensed`, `Archivo`, `Unbounded`, `Outfit`, `Hanken Grotesk`, `Manrope`) or Fontshare CDN (`Clash Display`/`Satoshi`/`Switzer`). **BAN serifs** (`Cormorant`, `Playfair`, `Instrument Serif`, `Newsreader`) on SaaS, tech, hardware, modern cafés, agencies, and youth brands unless requested.
-- **3-Tier Auto-Photos:** (1) User/repo media first; (2) Photo brands: generate/fetch real photos (`fetch-media.mjs` or image-gen, palette-matched, zero text); (3) No photos: `T1`/`T2`/`T6`/`T8`—**NEVER draw fake SVG scenes** or macOS chrome.
-- **Hard Bans:** Eyebrows above `<h1>`, two-tone H1s, dual hero buttons, prompt parroting. On polish, swap AI fonts (`Inter`, `Space Grotesk`, `Roboto`, `Poppins`, `DM Sans`, `IBM Plex Mono`), cliché palettes (obsidian+gold, slate+violet), and boilerplate shells unless custom fonts exist. **Sensory Gate:** Default-OFF WebGL/Web Audio.
+- **8 Topologies (Ban 2-col hero + 3-card rows):** `T1 Masthead+Strip` *(100vw wordmark+strip)* | `T2 Bottom-Pinned` *(centered thesis+16vw bottom mark)* | `T3 Object-Over-Type` *(display behind cutout+4-corner specs)* | `T4 Pinboard` *(centered H1+staggered plates)* | `T5 50/50 Split+Spec` *(photo left+1px spec right)* | `T6 Swiss Bands` *(1px rows+low-left type+inset photo)* | `T7 Full-Bleed` *(interiors/hospitality ONLY)* | `T8 Pro Instrument` *(workspace/ledger)*.
+- **Design-System Law (Apple, Linear, Vercel, Stripe, Wise, Airbnb, Ferrari):**
+  - **90% Neutral + 1 Accent:** Depth via stepped neutral surfaces, binary light/dark section alternation, and `box-shadow: 0 0 0 1px rgba(...)` rings—**ZERO** decorative background/button gradients.
+  - **Serif Quarantine:** Default to Google Fonts non-serif (`Bricolage Grotesque`, `Plus Jakarta Sans`, `Syne`, `Barlow Condensed`, `Archivo`, `Unbounded`, `Outfit`, `Hanken Grotesk`, `Manrope`) or Fontshare CDN (`Clash Display`/`Satoshi`/`Switzer`). **BAN serifs** (`Cormorant`, `Playfair`, `Instrument Serif`, `Newsreader`) on SaaS, tech, hardware, modern cafés, agencies, and youth brands unless requested.
+  - **Auto-Photos:** (1) User/repo media first; (2) Photo brands: generate/fetch real photos (`fetch-media.mjs` or image-gen, palette-matched, zero text); (3) No photos: `T1`/`T2`/`T6`/`T8`—**NEVER draw fake SVG scenes** or macOS chrome.
+  - **Reject-Before-Emit:** Before emitting code, verify hero `<=3` groups (no stat chips/logo walls/photo badges/nested boxes), `Sec 1 != Sec 2 != Sec 3`, zero eyebrows/two-tone H1s/dual hero buttons/AI fonts (`Inter`, `Space Grotesk`, `Roboto`, `Poppins`, `DM Sans`), default-OFF WebGL/Audio.
 
 ## 2. Dual-Mode Execution
-- **Mode A — Surgical Polish:** Run `node <skill-dir>/scripts/audit-static.mjs <dir>` (+ `audit-dom.mjs <url>` if live + Playwright; skips `<1s`). No shell → [forensics.md](references/forensics.md). Emit a 5–8 line **Deletion Manifest**; rebuild layout, type, and color in **one pass** via [brand-systems.md](references/brand-systems.md) + [art-direction.md](references/art-direction.md) preserving all routes, state, props, handlers, and tests.
-- **Mode B — Clean-Start:** Load max 2 refs: Brand/landing/commerce → [brand-systems.md](references/brand-systems.md) + [art-direction.md](references/art-direction.md); App/SaaS/docs → [layout-first.md](references/layout-first.md) + [ux-ergonomics.md](references/ux-ergonomics.md). Enforce the 5-Line Blueprint + Anti-Clutter Ceiling before styling.
+- **Mode A — Surgical Polish:** Run `node <skill-dir>/scripts/audit-static.mjs <dir>` (+ `audit-dom.mjs <url>` if live + Playwright; skips `<1s`). No shell → [forensics.md](references/forensics.md). Emit a 5-line **Deletion Manifest** + `GLASS SPEC`; rebuild layout, type, and color in **one pass** via [brand-systems.md](references/brand-systems.md) + [art-direction.md](references/art-direction.md) preserving all routes, state, props, handlers, and tests.
+- **Mode B — Clean-Start:** Load max 2 refs: Brand/landing/commerce → [brand-systems.md](references/brand-systems.md) + [art-direction.md](references/art-direction.md); App/SaaS/docs → [layout-first.md](references/layout-first.md) + [ux-ergonomics.md](references/ux-ergonomics.md).
 
 ## 3. On-Demand References (Max 2 Per Run)
 | Need | File |
 | :--- | :--- |
-| Topologies `T1–T8`, Serif Quarantine & effects | [brand-systems.md](references/brand-systems.md) |
+| Topologies `T1–T8`, Serif Quarantine & radii | [brand-systems.md](references/brand-systems.md) |
 | CSS Grid skeletons, anti-clutter & 1% finish | [art-direction.md](references/art-direction.md) |
 | Forms, controls, nav & cognitive load | [ux-ergonomics.md](references/ux-ergonomics.md) |
-| APCA/OKLCH optics, micro-type & surfaces | [craft-physics.md](references/craft-physics.md) |
+| APCA/OKLCH optics, ring-depth & type compression | [craft-physics.md](references/craft-physics.md) |
 | Loud + clean AI-slop checklist | [forensics.md](references/forensics.md) |
 | Utility/app layout-first planning | [layout-first.md](references/layout-first.md) |
 | Copy restraint & anti-parroting | [copy-restraint.md](references/copy-restraint.md) |
@@ -40,7 +44,7 @@ Pre-Code Cut:     <3 clutter items deleted BEFORE coding so Pass 1 ships clean>
 
 ## 4. QA & 5-Point Squint Critique
 1. Re-run `audit-static.mjs` (+ `audit-dom.mjs --shots <dir>` if live) for zero APCA, `390px`/`1440px` overflow, cue-stack, or motion regressions.
-2. **Squint Critique (≤ 2 shots):** Check desktop + mobile for *(a) Zero clutter & `>=45%` breathing room, (b) Non-template layout, (c) Era-fit non-serif/type voice, (d) 1% finish, (e) Inevitability*. Fix ONLY the **top 3 weakest pixels**, then re-verify.
+2. **Squint Critique (≤ 2 shots):** Check desktop + mobile for *(a) Zero clutter & `>=45%` whitespace, (b) Non-template layout, (c) Era-fit non-serif voice, (d) Ring/surface restraint, (e) Inevitability*. Fix ONLY the **top 3 weakest pixels**, then re-verify.
 
 ---
 
@@ -79,10 +83,10 @@ Pick 1 Hero (`T1–T8`), then **strictly alternate** downstream grids (`Sec 2 !=
 
 # Brand Systems: 8 Concrete Topologies, Serif Quarantine & Harmony
 
-Never repeat one house style (travertine + glass pill, serif + cream, or 2-col hero + 3 cards). Pick 1 topology from product soul and lock a verified font.
+Never repeat one house style (travertine + glass pill, serif + cream, or 2-col hero + 3 cards). Pick 1 topology from product soul, lock 1 radius family, and use a verified typeface.
 
 ## 1. The 8 Structurally Distinct Topologies (`T1–T8`)
-1. **T1 — Masthead + Edge Strip** *(apparel/retail)*: Hairline nav → `100vw` uppercase sans wordmark → `1px` meta rule → 4-col frameless photo strip (`0` card boxes, `0` hero buttons).
+1. **T1 — Masthead + Edge Strip** *(apparel/retail)*: Hairline nav → `100vw` edge-to-edge giant uppercase sans wordmark → `1px` meta rule → 4-col frameless photo strip (`0` card boxes, `0` hero buttons).
 2. **T2 — Bottom-Pinned Mark** *(studios/agencies)*: Atmospheric canvas, quiet 3-line centered thesis, colossal `16–18vw` wordmark pinned flush bottom.
 3. **T3 — Object-Over-Type** *(hardware/watches/audio/fashion)*: Edge-to-edge display behind centered cutout/portrait + 4-corner micro-specs (`>= 60%` open space).
 4. **T4 — Asymmetric Pinboard** *(creative/editorial)*: Vast open ground, centered H1 + 1 CTA, 3–4 uneven staggered plates (`grid-area` offsets)—zero symmetry.
@@ -102,9 +106,9 @@ Suggesting un-hosted font names causes silent fallback to `Cormorant`/`Playfair`
 - **Fontshare CDN (Only with explicit `api.fontshare.com/v2/css?f[]=...`):** `Clash Display`, `Satoshi`, `Switzer`, `General Sans`, `Cabinet Grotesk`.
 - **Replace AI Defaults on Polish:** Swap `Inter`, `Space Grotesk`, `Roboto`, `Poppins`, `DM Sans`, `IBM Plex Mono` unless custom brand fonts exist.
 
-## 3. Harmony & Earned Effects
-- Lock (1) spacing rhythm, (2) 2-color OKLCH ramp + 1 spot accent, (3) 1 `geometry_voice` (`0px`, `6–10px`, or organic pills), and (4) 1 type voice across all sections—while strictly varying section topologies down the scroll.
-- Clean refractive glass (`blur(12px)` + `1px` rim, zero heavy shadow stack) ONLY over photos in `T7`; razor `1px` rules in `T1`/`T5`/`T6`/`T8`. Zero glass on boring tools.
+## 3. Chiaroscuro Pacing, Radii & Earned Effects
+- **Harmony Contract:** Lock (1) `90%` neutral ladder + `1` surgical accent (`0` decorative gradients), (2) `1` radius family (`0–2px` | `6–8px` | `16–24px` + `0 0 0 1px` ring-border), (3) `1` type voice, and (4) binary light/dark section contrast down the scroll—while strictly varying section grids (`Sec 1 != Sec 2 != Sec 3`).
+- **Earned Effects Only:** Clean refractive glass (`blur(12px)` + `1px` rim, zero heavy shadow stack) ONLY over photos in `T7`; razor `1px` rules in `T1`/`T5`/`T6`/`T8`. Zero glass on boring utility apps.
 
 ---
 
@@ -139,27 +143,23 @@ Replace abstract benefits with concrete user outcomes, numbers, or domain terms:
 
 <!-- references/craft-physics.md -->
 
-# Universal Perceptual Physics: Color Optics, Typography & Surfaces
+# Universal Perceptual Physics: Color Optics, Ring-Depth & Type Compression
 
-Style-agnostic perceptual rules—never prescribe a house style, card count, or fixed aesthetic.
+Style-agnostic perceptual invariants distilled from real production design systems (Apple, Linear, Vercel, Stripe, Wise, Airbnb, Claude, Ferrari)—never a fixed template.
 
-## 1. APCA Luminance & OKLCH Color Optics
-- **APCA targets:** Long-form reading `|Lc| >= 90`; standard body `|Lc| >= 75`; secondary labels/table headers `|Lc| >= 60`; large display (`>= 24px` bold / `>= 36px`) & controls `|Lc| >= 45`.
-- **OKLCH & inverse area-to-chroma:** Author tokens in `oklch()` so equal `L` yields uniform visual weight across hues. Balance painted area inversely to chroma: dominant ground (`60%+`, `C <= 0.025`), structural surfaces (`30%`, `C <= 0.06`), focal CTA (`<= 10%`, `C >= 0.14`).
-- **Tinted neutrals & hue-shifted ramps:** Replace lifeless `#808080` mid-grays with subtle brand-biased neutrals (`C = 0.008–0.022`). Curve tonal ramps slightly warmer in highlights and cooler in shadows; recalibrate mid-tones across light vs. dark surrounds (simultaneous contrast) and step elevation tiers by `delta-L >= 0.05` for glare/uncalibrated displays.
-- **Chromostereopsis & CVD guard:** Never abut two high-chroma (`C > 0.12`) spectrally distant hues (`delta-H > 110deg`, e.g. vivid red on blue/green). Never encode status by hue alone—shift success teal-ward / danger warm-red (`delta-L >= 0.18`) and pair with an icon or text label. Avoid raw `#FFF` on `#000` halation.
+## 1. 90% Neutral Ladder, APCA & Zero-Gradient Discipline
+- **90% Neutral + 1 Surgical Accent:** Elite sites spend `>= 90%` of viewport area on a calibrated neutral ladder (e.g. cool stone `#FFFFFF -> #F5F5F7 -> #EBEBEB`, warm paper `#F6F4EF -> #FAF9F5 -> #E8E6DC`, or native obsidian `#08090A -> #0F1011 -> #191A1B`) punctuated by **ONE surgical CTA/active accent** (`<= 10%` area). **Ban decorative background/button gradients**—create scroll drama via photography and binary light/dark section alternation.
+- **APCA targets:** Long-form reading `|Lc| >= 90`; body `|Lc| >= 75`; secondary labels `|Lc| >= 60`; display (`>= 36px`) & controls `|Lc| >= 45`.
+- **OKLCH tinted neutrals & CVD guard:** Tint neutrals subtly toward brand hue (`C = 0.008–0.022`); never raw `#808080` or harsh `#FFF` on `#000` halation (`#F7F8F8` on `#08090A` or `#171717` on `#FFFFFF`). Step elevation by `delta-L >= 0.05`. Never abut opposing high-chroma hues (`delta-H > 110deg`) or encode status by hue alone.
 
-## 2. Optical Typography & Micro-Typesetting
-Never ban valid fonts (calibrated `Inter Variable` with `cv01`/`ss03` is elite craft). Enforce optical mechanics:
-- **True cuts & weight-skipping:** Set `font-synthesis: none` and `font-optical-sizing: auto`. Skip >= 2 weight steps (`700` over `400`, never `500` over `400`); ban weight `< 400` below `16px`; enforce `>= 16px` body/input floor; align mixed-size inline text with `align-items: baseline`.
-- **Leading coupled to measure:** Wider columns need taller leading (`1.55–1.65`); narrow cards/display need tighter leading (`1.0–1.25`); multi-line all-caps sit solid (`0.95–1.05`). Set `line-height: 0` on `sup`/`sub` so inline markers never break vertical rhythm.
-- **Tracking & alignment:** Tighten `>= 32px` display (`-0.02em` to `-0.04em`), slightly open `<= 12px`/uppercase labels (`+0.01em` to `+0.06em`), **never track out lowercase prose**. Ban centered multi-line paragraphs (`> 2` lines) and unhyphenated narrow `text-align: justify` ("rivers").
-- **Data, pairing & punctuation:** Apply `tabular-nums` to tables/prices/KPIs; pair anchor-first by clear contrast (never two similar sans-serifs) normalizing x-height (`font-size-adjust`); use real quotes (`“ ” ‘ ’`), en dashes (`–`) for ranges, em dashes (`—`, never `--`), `hanging-punctuation`, and `text-underline-offset` clearing descenders.
+## 2. Display Compression, Weight Personality & Micro-Typesetting
+- **Compress display, relax prose:** Large display (`>= 40px`) MUST compress tightly (`line-height: 0.88–1.08`, `letter-spacing: -0.03em to -0.05em`) while body prose breathes (`line-height: 1.55–1.65`, `letter-spacing: normal`). Never leave `h1` at generic `lh: 1.3; ls: 0`.
+- **Intentional weight voice:** Vary weight by brand soul—whispered authority (`300` display), engineered precision (`500–600`), or stamped billboard (`800–900`). Set `font-synthesis: none`, `font-optical-sizing: auto`, skip `>= 2` weights for contrast, enforce `>= 16px` body/input, align inline text by `baseline`.
+- **Data & punctuation:** Apply `tabular-nums` to all tables/prices/KPIs; open `<= 12px` uppercase tracking (`+0.04em–0.08em`), never track out lowercase prose; ban centered `> 2`-line paragraphs and unhyphenated `justify`; use real quotes (`“ ”`), en/em dashes (`–`, `—`), and clean `text-underline-offset`.
 
-## 3. Shape Coherence, One-Cue Surfaces & Daily Fatigue
-- Derive **one** consistent geometry voice from product emotion (`sharp 0–2px`, `chamfered`, `crisp-utility 4–8px`, `soft-tactile 14–28px`, or `hard-stroke` for personal indie tools only).
-- **One-Cue Surface Rule:** Frame containers with at most **one** cue (border *or* tonal shift *or* subtle interactive shadow)—never stack border + heavy shadow + `backdrop-blur` + gradient.
-- **Media reality & daily fatigue:** Without real photo/3D, carry craft via typography, proportion, real UI, and custom SVGs. Keep `hours-daily` canvases quiet; compact data tables are craft when scanning hundreds of rows.
+## 3. Shadow-as-Border, One-Cue Surfaces & Radius Discipline
+- **Shadow-as-border:** Prefer zero-blur hairline rings (`box-shadow: 0 0 0 1px rgba(0,0,0,0.08)` light / `1px solid rgba(255,255,255,0.08)` dark) over thick default gray borders. When elevating interactive cards, stack tight ring + soft brand-tinted ambient lift (`0 0 0 1px rgba(0,0,0,0.05), 0 4px 12px -4px rgba(15,23,42,0.08)`).
+- **One-Cue Surface & One Radius Family:** Frame boxes with max **1 cue** (ring *or* tonal shift *or* subtle lift—never border + heavy shadow + blur + gradient). Lock **1 radius family** per brand (`0–2px` precision | `6–8px` instrument | `16–24px` warm tactile | `9999px` pill CTAs). Keep `hours-daily` tools quiet and scannable.
 
 ---
 

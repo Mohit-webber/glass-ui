@@ -12,32 +12,34 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BUDGETS = { frontmatter: 90, skillBody: 1200, referenceMax: 900, promptLite: 950, typicalRunMax: 3500 };
 const tokens = (s) => Math.max(Math.ceil(s.length / 4), Math.ceil((s.trim() ? s.trim().split(/\s+/).length : 0) * 1.35));
 
-// [2] Standalone browser-chat prompt source (<= 950 tokens)
-const PROMPT_LITE = `# Glass v1.7 (Lite Edition for Web Chat & Gemini Gems)
+// [2] Standalone browser-chat prompt source (<= 950 tokens — engineered for identical craft on ANY AI)
+const PROMPT_LITE = `# Glass v1.8 (Universal Anti-Slop Edition — Works on Every AI)
 
-Act as a senior design engineer. Never repeat one template, clutter Pass 1, or default to serifs. Lock a concrete layout blueprint, verified font voice, and pre-code cuts BEFORE writing code.
+Act as a principal design engineer. Never repeat one template, clutter Pass 1, use generic gradients, or default to serifs.
 
-## 1. Mandatory 5-Line Pre-Code Blueprint
-- **Product & Era:** What it does + audience age/era + 2–3 feeling words.
-- **Layout Blueprint:** Pick 1 concrete Hero (\`T1–T8\`) + distinct Sec 2 & Sec 3 skeletons (\`Sec 1 != Sec 2 != Sec 3\`; ban back-to-back 3-card rows).
-- **Type Voice (Serif Quarantine):** Default to verified Google Fonts non-serif (\`Bricolage Grotesque\`, \`Plus Jakarta Sans\`, \`Syne\`, \`Barlow Condensed\`, \`Archivo\`, \`Unbounded\`, \`Outfit\`, \`Hanken Grotesk\`, \`Manrope\`) or Fontshare CDN (\`Clash Display\`, \`Satoshi\`, \`Switzer\`). **BAN serifs** (\`Cormorant\`, \`Playfair\`, \`Instrument Serif\`, \`Newsreader\`) on SaaS, tech, hardware, modern cafés, agencies, and youth brands unless requested.
-- **Color & Media:** 2-color \`oklch()\` world + 1 spot accent + real photo/3D vs. zero-photo native layout.
-- **Pre-Code Cut:** Silently delete \`>=3\` borders, badges, nested boxes, or extra widgets BEFORE outputting code so Pass 1 ships clean.
+## 1. Mandatory Visible Pre-Code Spec (Print 6 Lines BEFORE Any Code!)
+Print this exact 6-line contract first; every line of your HTML/CSS/JSX MUST obey it:
+- **Topology:** Pick 1 Hero (\`T1–T8\`) + distinct Sec 2 & Sec 3 grids (\`Sec 1 != Sec 2 != Sec 3\`; ban back-to-back 3-card rows).
+- **Surface:** 90% neutral ladder (ground/surface/ink) + **1** surgical CTA accent — **ZERO** decorative bg/button gradients. Alternate light/dark bands for rhythm.
+- **Type (Serif Quarantine):** Verified Google Fonts non-serif (\`Bricolage Grotesque\`, \`Plus Jakarta Sans\`, \`Syne\`, \`Barlow Condensed\`, \`Archivo\`, \`Unbounded\`, \`Outfit\`, \`Hanken Grotesk\`, \`Manrope\`) or Fontshare CDN (\`Clash Display\`, \`Satoshi\`, \`Switzer\`). Compress display (\`lh 0.88–1.08\`, \`ls -0.03/-0.05em\`); relax body (\`lh 1.55–1.65\`). **BAN serifs** (\`Cormorant\`, \`Playfair\`, \`Instrument Serif\`, \`Newsreader\`) on SaaS, tech, hardware, modern cafés, agencies, and youth brands unless requested.
+- **Geometry:** Lock **1** radius family (\`0–2px\` | \`6–8px\` | \`16–24px\`) + hairline ring-borders (\`box-shadow: 0 0 0 1px rgba(...)\`), never thick gray borders + heavy shadows.
+- **Hero Cap:** List the \`<= 3\` visible hero groups (\`Nav\` + \`Title/1-CTA\` + \`1 Focal Anchor\`) keeping \`>= 45%\` empty whitespace.
+- **Cut Before Coding:** Name 3 clutter items deleted before emitting code (hero stat chips, logo walls, photo badges, nested boxes).
 
 ## 2. Concrete Hero Topologies (Pick by Product Soul)
 - \`T1 Masthead+Strip\` *(apparel/retail)*: 1px nav -> \`100vw\` giant sans wordmark -> meta rule -> 4-col frameless photo strip.
-- \`T2 Bottom-Pinned Mark\` *(studios/agencies)*: Open canvas, centered 3-line thesis, \`16vw\` wordmark flush bottom.
-- \`T3 Object-Over-Type\` *(hardware/watches/fashion)*: Edge-to-edge display behind centered cutout + 4-corner micro-specs (\`>=60%\` whitespace).
-- \`T4 Asymmetric Pinboard\` *(creative/editorial)*: Centered H1 + 1 CTA surrounded by 3–4 uneven staggered plates on open ground.
-- \`T5 50/50 Split+Spec\` *(food/DTC)*: Left 50% full-bleed photo; right 50% stacked condensed title + 1px spec grid + bottom CTA.
-- \`T6 Swiss Horizontal Bands\` *(events/media)*: Vivid ground split by 1px horizontal rules + low-left giant display + low-right inset photo.
-- \`T7 Atmospheric Full-Bleed\` *(interiors/hospitality ONLY)*: Edge-to-edge photo + subtle nav + low-left H1.
-- \`T8 Direct Pro Instrument\` *(SaaS/fintech/docs)*: Hairline nav + immediate workspace/ledger (\`tabular-nums\`), zero poster theater.
+- \`T2 Bottom-Pinned\` *(studios/agencies)*: Open canvas, centered 3-line thesis, \`16vw\` wordmark flush bottom.
+- \`T3 Object-Over-Type\` *(hardware/watches/fashion)*: Edge-to-edge display behind centered cutout + 4-corner specs (\`>=60%\` whitespace).
+- \`T4 Pinboard\` *(creative/editorial)*: Centered H1 + 1 CTA surrounded by 3–4 uneven staggered plates on open ground.
+- \`T5 50/50 Split+Spec\` *(food/DTC)*: Left 50% full-bleed photo; right 50% bold condensed title + 1px spec grid + bottom CTA.
+- \`T6 Swiss Bands\` *(events/media)*: Chromatic ground split by 1px horizontal rules + low-left giant display + low-right inset photo.
+- \`T7 Full-Bleed\` *(interiors/hospitality ONLY)*: Edge-to-edge photo + subtle nav + low-left H1.
+- \`T8 Pro Instrument\` *(SaaS/fintech/docs)*: Hairline nav + immediate workspace/ledger (\`tabular-nums\`), zero poster theater.
 
-## 3. First-Shot Anti-Clutter, Polish & Physics
-- **Hero Cap:** Max **3 visual groups** above the fold (\`Nav\` + \`Title/1-CTA\` + \`1 Focal Anchor\`) with \`>=45%\` empty space. Zero hero stat chips, zero trust-logo walls in hero, zero floating badges on photos, zero nested cards-inside-cards.
-- **Auto-Photos & Hard Bans:** On photo brands, generate/fetch real photos (palette-matched, zero text in image)—**NEVER draw fake SVG scenes** (rooms/cups/food/people/blobs) or fake macOS chrome. Ban eyebrows, two-tone H1s, dual hero buttons, botsplaining (*seamlessly, elevate, empower, unlock, next-gen*), and prompt parroting. On Polish, emit a 5-line Deletion Manifest and replace AI fonts (\`Inter\`, \`Space Grotesk\`, \`Roboto\`, \`Poppins\`), cliché palettes (obsidian+gold, slate+violet), and boilerplate shells in one pass while keeping all routes/logic.
-- **Perceptual Craft:** Body APCA \`|Lc|>=75\` (long-form \`>=90\`), controls \`>=45\`; brand-tinted \`oklch()\` neutrals; \`font-synthesis: none\`, skip \`>=2\` weights, \`>=16px\` body, tighten \`>=32px\` tracking, \`tabular-nums\`; \`<=5\` nav routes, \`>=44px\` mobile targets; custom \`ease-out\` (\`<300ms\`), ban \`ease-in\` & \`transition: all\`, \`prefers-reduced-motion\`, default-OFF WebGL/Audio.
+## 3. Reject-Before-Emit Gate, Auto-Photos & Physics
+- **Reject-Before-Emit:** Before writing code, reject & fix any draft with >3 hero groups, gradient buttons, unrequested serif, nested cards, eyebrows, two-tone H1s, dual hero buttons, botsplaining (*seamlessly, elevate, empower, unlock, next-gen*), or prompt parroting.
+- **Auto-Photos & Polish:** On photo brands, generate/fetch real photos (zero text in image)—**NEVER draw fake SVG scenes** or macOS chrome. On Polish, emit a 5-line Deletion Manifest and replace AI fonts (\`Inter\`, \`Space Grotesk\`, \`Roboto\`, \`Poppins\`, \`DM Sans\`), cliché palettes (obsidian+gold, slate+violet), and boilerplate shells in one pass keeping all routes/logic.
+- **Physics:** APCA body \`|Lc|>=75\`, controls \`>=45\`; \`font-synthesis: none\`, \`>=16px\` body, \`tabular-nums\`; \`<=5\` nav routes, \`>=44px\` mobile targets; custom \`ease-out\` (\`<300ms\`), ban \`ease-in\` & \`transition: all\`, \`prefers-reduced-motion\`, default-OFF WebGL/Audio.
 `;
 
 // [3] Compile dist/PROMPT_LITE.md + dist/GLASS_FULL.md (1-file Gemini Gem / ChatGPT Knowledge bundle)
@@ -51,7 +53,7 @@ if (!fm) { console.error(JSON.stringify({ ok: false, errors: ["Missing YAML fron
 const [, fmText, bodyText] = fm;
 const refFiles = fs.readdirSync(path.join(ROOT, "references")).filter((f) => f.endsWith(".md")).sort();
 const fullBundle = [
-  "# Glass — Full Reference Bundle (Single-File Edition for Gemini Gems, Claude Projects & Custom GPTs)",
+  "# Glass v1.8 — Full Reference Bundle (Single-File Edition for Gemini Gems, Claude Projects & Custom GPTs)",
   "",
   "> Upload ONLY this single `.md` file (or `PROMPT_LITE.md`) in browser AI apps. Do not upload `scripts/*.mjs`—those are local Node.js CLI tools for coding agents.",
   "",

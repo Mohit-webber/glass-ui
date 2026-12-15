@@ -1,21 +1,17 @@
-# Universal Perceptual Physics: Color Optics, Typography & Surfaces
+# Universal Perceptual Physics: Color Optics, Ring-Depth & Type Compression
 
-Style-agnostic perceptual rules—never prescribe a house style, card count, or fixed aesthetic.
+Style-agnostic perceptual invariants distilled from real production design systems (Apple, Linear, Vercel, Stripe, Wise, Airbnb, Claude, Ferrari)—never a fixed template.
 
-## 1. APCA Luminance & OKLCH Color Optics
-- **APCA targets:** Long-form reading `|Lc| >= 90`; standard body `|Lc| >= 75`; secondary labels/table headers `|Lc| >= 60`; large display (`>= 24px` bold / `>= 36px`) & controls `|Lc| >= 45`.
-- **OKLCH & inverse area-to-chroma:** Author tokens in `oklch()` so equal `L` yields uniform visual weight across hues. Balance painted area inversely to chroma: dominant ground (`60%+`, `C <= 0.025`), structural surfaces (`30%`, `C <= 0.06`), focal CTA (`<= 10%`, `C >= 0.14`).
-- **Tinted neutrals & hue-shifted ramps:** Replace lifeless `#808080` mid-grays with subtle brand-biased neutrals (`C = 0.008–0.022`). Curve tonal ramps slightly warmer in highlights and cooler in shadows; recalibrate mid-tones across light vs. dark surrounds (simultaneous contrast) and step elevation tiers by `delta-L >= 0.05` for glare/uncalibrated displays.
-- **Chromostereopsis & CVD guard:** Never abut two high-chroma (`C > 0.12`) spectrally distant hues (`delta-H > 110deg`, e.g. vivid red on blue/green). Never encode status by hue alone—shift success teal-ward / danger warm-red (`delta-L >= 0.18`) and pair with an icon or text label. Avoid raw `#FFF` on `#000` halation.
+## 1. 90% Neutral Ladder, APCA & Zero-Gradient Discipline
+- **90% Neutral + 1 Surgical Accent:** Elite sites spend `>= 90%` of viewport area on a calibrated neutral ladder (e.g. cool stone `#FFFFFF -> #F5F5F7 -> #EBEBEB`, warm paper `#F6F4EF -> #FAF9F5 -> #E8E6DC`, or native obsidian `#08090A -> #0F1011 -> #191A1B`) punctuated by **ONE surgical CTA/active accent** (`<= 10%` area). **Ban decorative background/button gradients**—create scroll drama via photography and binary light/dark section alternation.
+- **APCA targets:** Long-form reading `|Lc| >= 90`; body `|Lc| >= 75`; secondary labels `|Lc| >= 60`; display (`>= 36px`) & controls `|Lc| >= 45`.
+- **OKLCH tinted neutrals & CVD guard:** Tint neutrals subtly toward brand hue (`C = 0.008–0.022`); never raw `#808080` or harsh `#FFF` on `#000` halation (`#F7F8F8` on `#08090A` or `#171717` on `#FFFFFF`). Step elevation by `delta-L >= 0.05`. Never abut opposing high-chroma hues (`delta-H > 110deg`) or encode status by hue alone.
 
-## 2. Optical Typography & Micro-Typesetting
-Never ban valid fonts (calibrated `Inter Variable` with `cv01`/`ss03` is elite craft). Enforce optical mechanics:
-- **True cuts & weight-skipping:** Set `font-synthesis: none` and `font-optical-sizing: auto`. Skip >= 2 weight steps (`700` over `400`, never `500` over `400`); ban weight `< 400` below `16px`; enforce `>= 16px` body/input floor; align mixed-size inline text with `align-items: baseline`.
-- **Leading coupled to measure:** Wider columns need taller leading (`1.55–1.65`); narrow cards/display need tighter leading (`1.0–1.25`); multi-line all-caps sit solid (`0.95–1.05`). Set `line-height: 0` on `sup`/`sub` so inline markers never break vertical rhythm.
-- **Tracking & alignment:** Tighten `>= 32px` display (`-0.02em` to `-0.04em`), slightly open `<= 12px`/uppercase labels (`+0.01em` to `+0.06em`), **never track out lowercase prose**. Ban centered multi-line paragraphs (`> 2` lines) and unhyphenated narrow `text-align: justify` ("rivers").
-- **Data, pairing & punctuation:** Apply `tabular-nums` to tables/prices/KPIs; pair anchor-first by clear contrast (never two similar sans-serifs) normalizing x-height (`font-size-adjust`); use real quotes (`“ ” ‘ ’`), en dashes (`–`) for ranges, em dashes (`—`, never `--`), `hanging-punctuation`, and `text-underline-offset` clearing descenders.
+## 2. Display Compression, Weight Personality & Micro-Typesetting
+- **Compress display, relax prose:** Large display (`>= 40px`) MUST compress tightly (`line-height: 0.88–1.08`, `letter-spacing: -0.03em to -0.05em`) while body prose breathes (`line-height: 1.55–1.65`, `letter-spacing: normal`). Never leave `h1` at generic `lh: 1.3; ls: 0`.
+- **Intentional weight voice:** Vary weight by brand soul—whispered authority (`300` display), engineered precision (`500–600`), or stamped billboard (`800–900`). Set `font-synthesis: none`, `font-optical-sizing: auto`, skip `>= 2` weights for contrast, enforce `>= 16px` body/input, align inline text by `baseline`.
+- **Data & punctuation:** Apply `tabular-nums` to all tables/prices/KPIs; open `<= 12px` uppercase tracking (`+0.04em–0.08em`), never track out lowercase prose; ban centered `> 2`-line paragraphs and unhyphenated `justify`; use real quotes (`“ ”`), en/em dashes (`–`, `—`), and clean `text-underline-offset`.
 
-## 3. Shape Coherence, One-Cue Surfaces & Daily Fatigue
-- Derive **one** consistent geometry voice from product emotion (`sharp 0–2px`, `chamfered`, `crisp-utility 4–8px`, `soft-tactile 14–28px`, or `hard-stroke` for personal indie tools only).
-- **One-Cue Surface Rule:** Frame containers with at most **one** cue (border *or* tonal shift *or* subtle interactive shadow)—never stack border + heavy shadow + `backdrop-blur` + gradient.
-- **Media reality & daily fatigue:** Without real photo/3D, carry craft via typography, proportion, real UI, and custom SVGs. Keep `hours-daily` canvases quiet; compact data tables are craft when scanning hundreds of rows.
+## 3. Shadow-as-Border, One-Cue Surfaces & Radius Discipline
+- **Shadow-as-border:** Prefer zero-blur hairline rings (`box-shadow: 0 0 0 1px rgba(0,0,0,0.08)` light / `1px solid rgba(255,255,255,0.08)` dark) over thick default gray borders. When elevating interactive cards, stack tight ring + soft brand-tinted ambient lift (`0 0 0 1px rgba(0,0,0,0.05), 0 4px 12px -4px rgba(15,23,42,0.08)`).
+- **One-Cue Surface & One Radius Family:** Frame boxes with max **1 cue** (ring *or* tonal shift *or* subtle lift—never border + heavy shadow + blur + gradient). Lock **1 radius family** per brand (`0–2px` precision | `6–8px` instrument | `16–24px` warm tactile | `9999px` pill CTAs). Keep `hours-daily` tools quiet and scannable.
