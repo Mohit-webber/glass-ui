@@ -17,7 +17,7 @@ assert.equal(build.ok, true);
 assert.ok(fs.existsSync(path.join(ROOT, "dist", "PROMPT_LITE.md")));
 
 // [2] Enforce zero external dependencies across core scripts
-for (const rel of ["scripts/audit-static.mjs", "scripts/build-lite.mjs", "scripts/install.mjs", "scripts/verify-release.mjs"]) {
+for (const rel of ["scripts/audit-static.mjs", "scripts/fetch-media.mjs", "scripts/build-lite.mjs", "scripts/install.mjs", "scripts/verify-release.mjs"]) {
   for (const m of fs.readFileSync(path.join(ROOT, rel), "utf8").matchAll(/^\s*import\s+[^'"]+from\s+['"]([^'"]+)['"]/gm)) {
     assert.ok(m[1].startsWith("node:"), `${rel} imports external package: ${m[1]}`);
   }
@@ -49,10 +49,13 @@ try {
     assert.equal(fs.readdirSync(path.join(d, "references")).filter((f) => f.endsWith(".md")).length, 10);
   }
 
+  const mediaHelp = run("scripts/fetch-media.mjs", ["--help"]);
+  assert.ok(Array.isArray(mediaHelp.providers) && mediaHelp.providers.length === 3);
+
   console.log(JSON.stringify({
     ok: true,
-    suite: "glass-v1.5.1-release",
-    results: { budgets: build.budgets, zeroExternalDeps: "PASS", staticAudit: { slopHits: slopRes.totalFindings, cleanHits: 0 }, domFallback: domRes.reason, crossAiInstall: { targets: 3, files: inst.fileCount } }
+    suite: "glass-v1.6.0-release",
+    results: { budgets: build.budgets, zeroExternalDeps: "PASS", staticAudit: { slopHits: slopRes.totalFindings, cleanHits: 0 }, domFallback: domRes.reason, mediaFetcher: "PASS", crossAiInstall: { targets: 3, files: inst.fileCount } }
   }, null, 2));
 } finally {
   fs.rmSync(tmp, { recursive: true, force: true });

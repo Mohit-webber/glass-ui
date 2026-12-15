@@ -30,7 +30,7 @@ if (!dests) { console.error(JSON.stringify({ ok: false, error: `Unknown --target
 
 // [3] Copy only lean runtime files (SKILL.md, references/*.md, audit scripts)
 const files = [
-  "SKILL.md", "scripts/audit-static.mjs", "scripts/audit-dom.mjs",
+  "SKILL.md", "scripts/audit-static.mjs", "scripts/audit-dom.mjs", "scripts/fetch-media.mjs",
   ...fs.readdirSync(path.join(ROOT, "references")).filter((f) => f.endsWith(".md")).sort().map((f) => path.join("references", f))
 ];
 if (!dryRun) {

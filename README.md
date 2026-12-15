@@ -11,15 +11,19 @@
 
 ---
 
-## Visual Proof (Built With Glass)
+## Visual Proof — One Skill, Zero House Style
 
-A 5-section architectural lighting studio built cleanly under `Glass` rules—**0** static slop findings, **0** APCA contrast failures, **0px** desktop/mobile overflow, and **zero** obsidian+gold, bento-box, or `Inter + Mono` clichés:
+Every site below was built strictly under `Glass` rules—**0** static slop findings, **0px** desktop/mobile overflow, and **completely different layouts, navbars, type systems, and color worlds** tailored to each brand:
 
 ![Glass Showcase — Full-bleed architectural hero with clean refractive glass nav pill and terracotta spot CTA](docs/images/showcase-hero.png)
 
-| Staggered Arch & Soft-Edge CSS Masks | Botanical Pine Polarity Inversion & Monumental Footer |
+| Playful Tactile Pop (Consumer Beverage) | Ice-Silver Industrial Showroom (Audio Hardware) |
 | :---: | :---: |
-| ![Staggered editorial layout with architectural arch mask and dissolving edge mask](docs/images/showcase-stagger.png) | ![Full-bleed botanical pine ledger band and monumental footer wordmark](docs/images/showcase-polarity.png) |
+| ![Playful yellow tactile pop soda site with organic waves and studio cutout](docs/images/showcase-zest.png) | ![Frost-silver industrial headphone showroom with ghost outline wordmark](docs/images/showcase-aura.png) |
+
+| Diagonal Chromatic Poster (Cinema House) | Staggered Arch Masks & Polarity Inversion (Studio) |
+| :---: | :---: |
+| ![Diagonal crimson and vermilion cinema poster with vertical spine nav](docs/images/showcase-monolith.png) | ![Staggered editorial layout with architectural arch mask and dissolving edge mask](docs/images/showcase-stagger.png) |
 
 ---
 
@@ -29,12 +33,12 @@ Most "make it look modern" prompts replace cheap AI slop with **fancy slop**—o
 
 `Glass` solves both generic slop and fancy slop with four engineered guardrails:
 
-1. **Product-First Context Lock (Zero Template Copying):** Never copies reference layouts, fixed card counts, or rigid font/radius lookup tables. Every run locks the product, visitor goal, emotional register, usage cadence, and real media availability before editing a line of code.
-2. **Dual-Mode Workflow:**
+1. **8 Distinct Visual Grammars & 5 Diversity Axes (Zero House Style):** Never copies reference layouts or repeats one "dark glass" look across unrelated brands. Independently calibrates **Visual Grammar** (*Diagonal Poster, Playful Tactile Pop, Ice-Silver Industrial, Cyber Matrix, Swiss Macro, 50/50 Lookbook, Atmospheric Architectural, or Daylight/Graphite Pro Instrument*), **Nav Architecture**, **Focal Anchor**, **Geometry**, and **Audience Era**.
+2. **3-Tier Automatic Real-Photo Protocol (`scripts/fetch-media.mjs`):** On photo-driven brands, proactively adds real photography via your agent's native image-gen tool or the included zero-dependency `fetch-media.mjs` CLI (official free Pexels / Unsplash / Openverse APIs)—strictly banning cartoon SVG clip-art scenes and hallucinated 404 URLs.
+3. **Dual-Mode Workflow:**
    - **Mode A — Surgical Polish (Refactor AI-Slop Apps):** Runs deterministic static + optional live DOM/APCA forensics → emits a 5–8 line **Deletion Manifest** → strips loud slop and "clean AI slop" (**actively replacing default AI fonts, cliché palettes, and boilerplate hero/card shells** unless custom brand fonts exist) while keeping every route, prop, state hook, handler, and test intact.
-   - **Mode B — Clean-Start (Build From Scratch):** Optional skippable asset/font intake → locks an anti-cliché 2-color OKLCH palette, modern foundry typography, and non-AI layout topology **before** styling → alternates section rhythms cleanly down the scroll.
-3. **Anti-Fancy-Slop & Accessibility Physics:** Preserves genuine brand polarity on real utilities (local clinics, B2B dashboards, and docs never turn into dark agency clones), enforces **W3G APCA perceptual contrast** (`|Lc| ≥ 75/60/45`) and **Frequency-Zero motion** (`0ms` on high-frequency daily shortcuts), permits clean refractive glassmorphism/CSS masks strictly where earned, and hard-gates WebGL shaders & Web Audio SFX **OFF by default**.
-4. **Zero-Dependency Forensic Scripts:** Pure Node 18+ static slop scanner (`audit-static.mjs`) + optional rendered Playwright DOM/APCA/overflow verifier (`audit-dom.mjs`) that auto-uses existing Chromium/Chrome/Edge and skips cleanly in `<1s` if Playwright is absent.
+   - **Mode B — Clean-Start (Build From Scratch):** Locks product soul, 1 of 8 Visual Grammars, real photography, and contemporary foundry typography **before** styling—alternating section rhythms cleanly down the scroll.
+4. **Zero-Dependency Forensic Scripts:** Pure Node 18+ static slop scanner (`audit-static.mjs`), verified photo fetcher (`fetch-media.mjs`), and optional rendered Playwright DOM/APCA/overflow verifier (`audit-dom.mjs`) that auto-uses existing Chromium/Chrome/Edge and skips cleanly in `<1s` if Playwright is absent.
 
 ---
 
@@ -66,7 +70,7 @@ node scripts/install.mjs --target all --global           # All supported agents 
 
 ### Option 2: Web Chats (Claude.ai, ChatGPT, Gemini Web)
 - **Claude.ai Skills (`/glass`):** Download **`glass-skill.zip`** from the [latest GitHub Release](https://github.com/Mohit-webber/glass-ui/releases/latest) and upload it under **Settings → Capabilities → Skills**.
-- **Claude Projects / Custom GPTs / Gemini Gems:** Copy or attach **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** (**924 tokens**) as your system instructions.
+- **Claude Projects / Custom GPTs / Gemini Gems:** Copy or attach **[`dist/PROMPT_LITE.md`](dist/PROMPT_LITE.md)** (**937 tokens**) as your system instructions.
 
 ---
 
@@ -77,19 +81,19 @@ Progressive disclosure keeps idle startup cost to **66 tokens** and caps typical
 | Loading Tier / Module | Tokens | When Loaded |
 | :--- | :---: | :--- |
 | **Tier 1 — Discovery** (`SKILL.md` YAML frontmatter) | **66** | Always (session startup) |
-| **Tier 2 — Core Router** (`SKILL.md` body) | **1,167** | Only when a UI task triggers Glass |
+| **Tier 2 — Core Router** (`SKILL.md` body) | **1,189** | Only when a UI task triggers Glass |
 | **Tier 3 — `references/forensics.md`** | **577** | On-demand (loud + clean AI-slop checklist) |
 | **Tier 3 — `references/stack-react.md`** | **589** | On-demand (React / Next.js / Vite refactor safety) |
 | **Tier 3 — `references/stack-tailwind.md`** | **613** | On-demand (Tailwind token & utility hygiene) |
 | **Tier 3 — `references/copy-restraint.md`** | **618** | On-demand (anti-botsplaining & anti-prompt-parroting) |
 | **Tier 3 — `references/motion-physics.md`** | **683** | On-demand (custom easing & Frequency-Zero motion) |
 | **Tier 3 — `references/layout-first.md`** | **689** | On-demand (utility/app layout-first planning) |
-| **Tier 3 — `references/art-direction.md`** | **788** | On-demand (6 modern topologies, anti-SVG-clip-art ban & 1% craft) |
-| **Tier 3 — `references/brand-systems.md`** | **818** | On-demand (anti-cliché palettes, audience-era fit, type voices, harmony, clean glass/masks) |
+| **Tier 3 — `references/art-direction.md`** | **838** | On-demand (diverse topologies, photo art-direction & 1% craft) |
 | **Tier 3 — `references/ux-ergonomics.md`** | **844** | On-demand (forms, controls, nav & cognitive load) |
 | **Tier 3 — `references/craft-physics.md`** | **845** | On-demand (APCA/OKLCH optics, micro-type & surfaces) |
-| **Browser-Chat Tier** (`dist/PROMPT_LITE.md`) | **924** | Standalone web-chat edition |
-| **Typical Run Total** *(Core + 2 largest refs + static JSON)* | **≤ 3,456** | Strictly under **3,500-token** ceiling |
+| **Tier 3 — `references/brand-systems.md`** | **860** | On-demand (8 visual grammars, 5 diversity axes, era fit & effects) |
+| **Browser-Chat Tier** (`dist/PROMPT_LITE.md`) | **937** | Standalone web-chat edition |
+| **Typical Run Total** *(Core + 2 largest refs + static JSON)* | **≤ 3,494** | Strictly under **3,500-token** ceiling |
 
 ---
 
@@ -107,6 +111,9 @@ node scripts/audit-dom.mjs http://localhost:3000
 
 # Tier 2: Optional capped visual critique capture (at most 2 viewport PNGs saved to disk)
 node scripts/audit-dom.mjs http://localhost:3000 --shots ./.qa-shots
+
+# Verified Media Fetcher: Download real commercial photos (uses free PEXELS_API_KEY, UNSPLASH_ACCESS_KEY, or zero-key Openverse)
+node scripts/fetch-media.mjs "minimalist architecture interior" --orientation landscape --count 3 --download ./assets/media
 ```
 
 ---

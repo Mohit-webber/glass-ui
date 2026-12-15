@@ -1,33 +1,24 @@
-# Brand Systems: Color Variety, Audience Era, Type & Clean Effects
+# Brand Systems: 8 Visual Grammars, 5 Diversity Axes & Earned Effects
 
-Break AI palette/layout collapse while keeping multi-section pages cohesive, crisp, and calibrated to the real audience.
+Never fall into one house style (e.g. travertine + floating glass pill + low-left H1). Pick 1 grammar from the product's soul and vary all 5 axes independently.
 
-## 1. Anti-Cliché Color Worlds & Audience Era Calibration
-On Clean-Start **and AI-slop polish**, **reject the vertical's #1 AI cliché** (finance != obsidian+gold; SaaS != purple/indigo; wellness != pastel beige; agency != black+Instrument Serif) and replace default AI fonts (`Inter`, `Space Grotesk`, `Roboto`, `Poppins`, `IBM Plex Mono`) unless custom brand fonts exist.
+## 1. The 8 Distinct Visual Grammars (Choose 1 by Product Soul)
+1. **Diagonal Chromatic Poster** *(film, media, events, studios)*: Razor `0px` angled color-blocks (crimson/vermilion/cobalt), colossal condensed type crossing seams, **vertical left spine nav**—zero glass blur.
+2. **Playful Tactile Pop** *(drinks, food, books, youth apps)*: Vivid sunlit grounds (butter yellow, tangerine, mint, cream), organic curved wave shapes, chunky ink-trap display, bold spot CTA, tilted floating products.
+3. **Ice-Silver Industrial Showroom** *(hardware, audio, drones, robotics)*: Frost-silver daylight (`#EDF1F5`), giant ghosted outline wordmark behind floating aluminum product, micro-spec top bar (clock + `menu` chip), quiet low-left caption.
+4. **Modular Cyber Matrix** *(security, AI infra, dev platforms)*: Exposed viewport-filling rounded-cell grid revealing subject behind seams, **bottom-docked nav**, phosphor/signal accent tiles, live console rail.
+5. **Swiss Macro Precision** *(watches, aerospace, pro gear)*: Centered macro product photo, wide-tracked uppercase centered display, bracketed `[01]` top index nav, rectangular anodized CTA bottom-center.
+6. **Stark Dual-Plane Lookbook** *(fashion, beauty, fragrance)*: 50/50 high-contrast split planes, delicate centered monogram, razor hairline CTA straddling the seam.
+7. **Atmospheric Architectural Canvas** *(strictly interiors, hospitality, architecture)*: Full-bleed stone/wood photo, floating refractive glass pill, low-left headline, numbered hairline ledger.
+8. **Daylight / Graphite Pro Instrument** *(B2B SaaS, finance, docs)*: Crisp paper (`#F6F4EF`) or calibrated graphite workspace, hairline tables, `tabular-nums`, zero poster theater.
 
-**Calibrate to Audience Age/Era (Critical):**
-- **Modern Youth Luxury (16–35 — flagship cafés, fashion, design culture):** Sculptural minimalism, raw stone/plaster/anodized chrome/stark monochrome contrast, bold grotesque or sharp contemporary display type, high-fashion silence (Seoul/Tokyo/Milan flagship spaces)—**NEVER** 1990s burgundy+gold wine menus or bridal cursive italics!
-- **Heritage Luxury (wealth, legal, private clubs):** Quiet stone/forest/oxblood + restrained editorial serif.
+## 2. Vary All 5 Axes + Era Calibration
+- **Nav:** Top hairline | Floating pill *(#7 only)* | Bottom dock *(#4)* | Vertical spine *(#1)* | Bracketed `[01]` *(#5)* | Centered monogram *(#6)*.
+- **Focal Anchor:** Center product *(#3/#5)* | Diagonal seam *(#1)* | 50/50 split *(#6)* | Left type + floating right objects *(#2)* | Low-left *(#7)* | Direct workspace *(#8)*.
+- **Geometry:** Razor `0px` | Crisp `6–12px` | Organic waves/pills.
+- **Era & Anti-Cliché:** 16–35 luxury = stone/chrome/monochrome + grotesque/display (never 1990s wine menus or bridal italics). Reject vertical clichés (finance != obsidian+gold; SaaS != purple/indigo) and replace AI fonts (`Inter`, `Space Grotesk`, `Roboto`, `Poppins`, `IBM Plex Mono`) on Clean-Start & polish.
+- **Type Voices:** Architectural (`Clash Display`, `Switzer`, `General Sans`, `Syne`, `Bricolage Grotesque`) · Poster (`Barlow Condensed`, `Archivo`, `Unbounded`) · Editorial (`Cormorant Garamond`, `Boska`, `Fraunces`) · Reading (`Satoshi`, `Instrument Sans`, `Source Serif 4`).
 
-Anchor on **2 OKLCH poles + 1 spot accent** (starting dimensions—adapt, never copy blindly):
-- **Warm Travertine & Espresso:** `#F6F3EC` + `#1B1815` + terracotta strike.
-- **Architectural Monochrome & Chrome:** raw plaster `#F2F1EE` + obsidian `#0F1012` + cobalt/vermilion/olive strike.
-- **Botanical Pine & Bone:** `#F8F4EC` + deep pine `#142B21` + warm ochre/citrus strike.
-- **Ice-Silver Alloy:** `#EBF0F4` + anodized graphite `#151B22` + signal orange.
-- **Bold Print Broadsheet:** full-bleed vermilion, cobalt, or moss plane + stark ink/cream.
-- **Calibrated Graphite / Crisp Civic Light:** tinted charcoal (`C 0.01–0.018`) for dark tools; `#FFFFFF` + `#0B0C0C` for civic/docs.
-
-## 2. Contemporary Type Voices (Rotate by Brand & Era)
-Prefer **single-family scale dominance** (`4x–6x`) or 1 high-contrast pairing:
-- **Architectural / Youth Luxury:** `Switzer`, `General Sans`, `Clash Display`, `Syne`, `Bricolage Grotesque`, `Cabinet Grotesk`
-- **Warm Humanist:** `Satoshi`, `Plus Jakarta Sans`, `Instrument Sans`
-- **Editorial Serif (contemporary, never bridal):** `Cormorant Garamond`, `Boska`, `Fraunces` (+ stark sans)
-- **Industrial / Reading:** `Barlow Condensed`, `Archivo`, `Geist`, `Source Serif 4`, `Newsreader`
-
-## 3. Multi-Section Harmony & Varied Placement
-- **Harmony Contract (4 constants page-wide):** Keep (1) spacing rhythm, (2) 2-color OKLCH ramp + 1 spot accent, (3) 1 `geometry_voice`, and (4) 1 type voice identical across every section.
-- **Variety Rule:** Never repeat adjacent layouts—alternate Hero (*Full-Bleed/Split*) -> *Oversized Manifesto* -> *Staggered Offset Photo + Copy* -> *4:8 Sticky Rail + Ledger* -> *Polarity Inversion Band* -> *Monumental Footer*.
-
-## 4. Earned Modern Effects (Clean Glass & Masks)
-- **Clean Refractive Glass:** Strictly 1 framing cue floating over real photos (`backdrop-filter: blur(12px) saturate(135%)` + `1px` rim, **zero** heavy shadow stacking, `Lc >= 60`)—e.g. 1 nav pill or contextual pin; never glass card grids over tables.
-- **CSS Masks:** Intentional `clip-path` chamfers/arches or soft `mask-image` fades matching `geometry_voice` and passing the Deletion Test. Never add decorative glass/masks to boring `tool`/`read`/`service` apps.
+## 3. Harmony & Earned Effects
+- **Harmony Contract:** Lock (1) spacing rhythm, (2) 2-color OKLCH ramp + 1 spot accent, (3) 1 `geometry_voice`, and (4) 1 type voice across every section—never repeat adjacent layouts.
+- **Earned Effects:** Clean refractive glass (`blur(12px)` + `1px` rim, ZERO shadow stack) ONLY over photos in Grammar #7; `clip-path` diagonals/arches/waves matching `geometry_voice`. Zero decorative glass/masks on boring `tool`/`read`/`service` apps.
